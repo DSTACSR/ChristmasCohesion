@@ -14,7 +14,8 @@ window.QUESTION_SETS = {
       ],
       "hints": [
         "hints/F2-Q02-1.jpg"
-      ]
+      ],
+      "gallery": "Sacred Caves"
     },
     {
       "question_id": "F2-Q06",
@@ -28,7 +29,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q06-1.jpg"
-      ]
+      ],
+      "gallery": "Sacred Caves"
     },
     {
       "question_id": "F2-Q16",
@@ -42,7 +44,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q16-1.jpg"
-      ]
+      ],
+      "gallery": "Ancestors and Rituals"
     },
     {
       "question_id": "F2-Q23",
@@ -56,7 +59,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q23-1.jpg"
-      ]
+      ],
+      "gallery": "Ancestors and Rituals"
     },
     {
       "question_id": "F2-Q26",
@@ -70,7 +74,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q26-1.jpg"
-      ]
+      ],
+      "gallery": "Ancestors and Rituals"
     },
     {
       "question_id": "F2-Q11",
@@ -87,7 +92,8 @@ window.QUESTION_SETS = {
       "hints": [
         "hints/F2-Q11-1.jpg",
         "hints/F2-Q11-2.jpg"
-      ]
+      ],
+      "gallery": "Ancient Religions (The Kwan Im Thong Hood Cho Temple Gallery)"
     },
     {
       "question_id": "F2-Q21",
@@ -103,7 +109,8 @@ window.QUESTION_SETS = {
       ],
       "hints": [
         "hints/F2-Q21-1.jpg"
-      ]
+      ],
+      "gallery": "Christian Art"
     },
     {
       "question_id": "F1-Q05",
@@ -117,7 +124,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q05-1.jpg"
-      ]
+      ],
+      "gallery": "Tang Shipwreck"
     },
     {
       "question_id": "F1-Q19",
@@ -131,7 +139,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q19-1.jpg"
-      ]
+      ],
+      "gallery": "Tang Shipwreck"
     },
     {
       "question_id": "F1-Q10",
@@ -145,7 +154,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q10-1.jpg"
-      ]
+      ],
+      "gallery": "Maritime Trade"
     },
     {
       "question_id": "F1-Q11",
@@ -159,7 +169,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q11-1.jpg"
-      ]
+      ],
+      "gallery": "Maritime Trade"
     },
     {
       "question_id": "F1-Q22",
@@ -173,7 +184,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q22-1.jpg"
-      ]
+      ],
+      "gallery": "Maritime Trade"
     },
     {
       "question_id": "F1-Q13",
@@ -187,7 +199,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q13-1.jpg"
-      ]
+      ],
+      "gallery": "Court and Company"
     },
     {
       "question_id": "F3-Q08",
@@ -201,7 +214,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F3-Q08-1.jpg"
-      ]
+      ],
+      "gallery": "Ceramics"
     },
     {
       "question_id": "F3-Q11",
@@ -215,7 +229,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F3-Q11-1.jpg"
-      ]
+      ],
+      "gallery": "Ceramics"
     },
     {
       "question_id": "F3-Q16",
@@ -229,7 +244,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F3-Q16-1.jpg"
-      ]
+      ],
+      "gallery": "Design"
     }
   ],
   "B": [
@@ -245,7 +261,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q02-1.jpg"
-      ]
+      ],
+      "gallery": "Tang Shipwreck"
     },
     {
       "question_id": "F1-Q16",
@@ -259,7 +276,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q16-1.jpg"
-      ]
+      ],
+      "gallery": "Tang Shipwreck"
     },
     {
       "question_id": "F1-Q18",
@@ -273,7 +291,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q18-1.jpg"
-      ]
+      ],
+      "gallery": "Tang Shipwreck"
     },
     {
       "question_id": "F1-Q20",
@@ -287,7 +306,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q20-1.jpg"
-      ]
+      ],
+      "gallery": "Tang Shipwreck"
     },
     {
       "question_id": "F1-Q23",
@@ -301,7 +321,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q23-1.jpg"
-      ]
+      ],
+      "gallery": "Maritime Trade"
     },
     {
       "question_id": "F1-Q24",
@@ -315,7 +336,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q24-1.jpg"
-      ]
+      ],
+      "gallery": "Maritime Trade"
     },
     {
       "question_id": "F1-Q26",
@@ -329,7 +351,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q26-1.jpg"
-      ]
+      ],
+      "gallery": "Court and Company"
     },
     {
       "question_id": "F3-Q06",
@@ -343,7 +366,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F3-Q06-1.jpg"
-      ]
+      ],
+      "gallery": "Ceramics"
     },
     {
       "question_id": "F3-Q07",
@@ -357,7 +381,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F3-Q07-1.jpg"
-      ]
+      ],
+      "gallery": "Ceramics"
     },
     {
       "question_id": "F3-Q15",
@@ -371,7 +396,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F3-Q15-1.jpg"
-      ]
+      ],
+      "gallery": "Design"
     },
     {
       "question_id": "F2-Q05",
@@ -385,7 +411,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q05-1.jpg"
-      ]
+      ],
+      "gallery": "Sacred Caves"
     },
     {
       "question_id": "F2-Q20",
@@ -399,7 +426,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q20-1.jpg"
-      ]
+      ],
+      "gallery": "Ancestors and Rituals"
     },
     {
       "question_id": "F2-Q25",
@@ -413,7 +441,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q25-1.jpg"
-      ]
+      ],
+      "gallery": "Ancestors and Rituals"
     },
     {
       "question_id": "F2-Q18",
@@ -427,7 +456,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q18-1.jpg"
-      ]
+      ],
+      "gallery": "Christian Art"
     },
     {
       "question_id": "F2-Q13",
@@ -441,7 +471,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q13-1.jpg"
-      ]
+      ],
+      "gallery": "Elegant Sounds"
     },
     {
       "question_id": "F2-Q29",
@@ -455,7 +486,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q29-1.jpg"
-      ]
+      ],
+      "gallery": "Elegant Sounds"
     }
   ],
   "C": [
@@ -471,7 +503,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F3-Q02-1.jpg"
-      ]
+      ],
+      "gallery": "Jewellery"
     },
     {
       "question_id": "F3-Q03",
@@ -485,7 +518,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F3-Q03-1.jpg"
-      ]
+      ],
+      "gallery": "Jewellery"
     },
     {
       "question_id": "F3-Q05",
@@ -499,7 +533,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F3-Q05-1.jpg"
-      ]
+      ],
+      "gallery": "Jewellery"
     },
     {
       "question_id": "F3-Q14",
@@ -513,7 +548,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F3-Q14-1.jpg"
-      ]
+      ],
+      "gallery": "Design"
     },
     {
       "question_id": "F2-Q01",
@@ -527,7 +563,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q01-1.jpg"
-      ]
+      ],
+      "gallery": "Sacred Caves"
     },
     {
       "question_id": "F2-Q14",
@@ -541,7 +578,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q14-1.jpg"
-      ]
+      ],
+      "gallery": "Ancestors and Rituals"
     },
     {
       "question_id": "F2-Q27",
@@ -557,7 +595,8 @@ window.QUESTION_SETS = {
       ],
       "hints": [
         "hints/F2-Q27-1.jpg"
-      ]
+      ],
+      "gallery": "Christian Art"
     },
     {
       "question_id": "F2-Q10",
@@ -571,7 +610,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q10-1.jpg"
-      ]
+      ],
+      "gallery": "Islamic Art"
     },
     {
       "question_id": "F2-Q28",
@@ -585,7 +625,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q28-1.jpg"
-      ]
+      ],
+      "gallery": "Islamic Art"
     },
     {
       "question_id": "F2-Q31",
@@ -601,7 +642,8 @@ window.QUESTION_SETS = {
       ],
       "hints": [
         "hints/F2-Q31-1.jpg"
-      ]
+      ],
+      "gallery": "Islamic Art"
     },
     {
       "question_id": "F1-Q03",
@@ -615,7 +657,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q03-1.jpg"
-      ]
+      ],
+      "gallery": "Tang Shipwreck"
     },
     {
       "question_id": "F1-Q04",
@@ -629,7 +672,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q04-1.jpg"
-      ]
+      ],
+      "gallery": "Tang Shipwreck"
     },
     {
       "question_id": "F1-Q17",
@@ -643,7 +687,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q17-1.jpg"
-      ]
+      ],
+      "gallery": "Tang Shipwreck"
     },
     {
       "question_id": "F1-Q28",
@@ -657,7 +702,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q28-1.jpg"
-      ]
+      ],
+      "gallery": "Tang Shipwreck"
     },
     {
       "question_id": "F1-Q08",
@@ -671,7 +717,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q08-1.jpg"
-      ]
+      ],
+      "gallery": "Maritime Trade"
     },
     {
       "question_id": "F1-Q14",
@@ -685,7 +732,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q14-1.jpg"
-      ]
+      ],
+      "gallery": "Court and Company"
     }
   ],
   "D": [
@@ -701,7 +749,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F3-Q09-1.jpg"
-      ]
+      ],
+      "gallery": "Ceramics"
     },
     {
       "question_id": "F3-Q10",
@@ -715,7 +764,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F3-Q10-1.jpg"
-      ]
+      ],
+      "gallery": "Ceramics"
     },
     {
       "question_id": "F3-Q12",
@@ -729,7 +779,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F3-Q12-1.jpg"
-      ]
+      ],
+      "gallery": "Ceramics"
     },
     {
       "question_id": "F3-Q13",
@@ -743,7 +794,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F3-Q13-1.jpg"
-      ]
+      ],
+      "gallery": "Design"
     },
     {
       "question_id": "F1-Q12",
@@ -757,7 +809,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q12-1.jpg"
-      ]
+      ],
+      "gallery": "Court and Company"
     },
     {
       "question_id": "F1-Q25",
@@ -771,7 +824,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q25-1.jpg"
-      ]
+      ],
+      "gallery": "Court and Company"
     },
     {
       "question_id": "F1-Q01",
@@ -785,7 +839,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q01-1.jpg"
-      ]
+      ],
+      "gallery": "Tang Shipwreck"
     },
     {
       "question_id": "F1-Q06",
@@ -799,7 +854,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q06-1.jpg"
-      ]
+      ],
+      "gallery": "Tang Shipwreck"
     },
     {
       "question_id": "F1-Q21",
@@ -813,7 +869,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q21-1.jpg"
-      ]
+      ],
+      "gallery": "Maritime Trade"
     },
     {
       "question_id": "F1-Q27",
@@ -827,7 +884,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F1-Q27-1.jpg"
-      ]
+      ],
+      "gallery": "Singapore Archaeology"
     },
     {
       "question_id": "F2-Q08",
@@ -841,7 +899,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q08-1.jpg"
-      ]
+      ],
+      "gallery": "Ancestors and Rituals"
     },
     {
       "question_id": "F2-Q15",
@@ -855,7 +914,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q15-1.jpg"
-      ]
+      ],
+      "gallery": "Ancestors and Rituals"
     },
     {
       "question_id": "F2-Q17",
@@ -869,7 +929,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q17-1.jpg"
-      ]
+      ],
+      "gallery": "Ancestors and Rituals"
     },
     {
       "question_id": "F2-Q22",
@@ -883,7 +944,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q22-1.jpg"
-      ]
+      ],
+      "gallery": "Ancestors and Rituals"
     },
     {
       "question_id": "F2-Q07",
@@ -897,7 +959,8 @@ window.QUESTION_SETS = {
       "images": [],
       "hints": [
         "hints/F2-Q07-1.jpg"
-      ]
+      ],
+      "gallery": "Sacred Caves"
     },
     {
       "question_id": "F2-Q24",
@@ -914,7 +977,300 @@ window.QUESTION_SETS = {
       ],
       "hints": [
         "hints/F2-Q24-1.jpg"
-      ]
+      ],
+      "gallery": "Christian Art"
     }
+  ]
+};
+
+// Exact team-specific question order from organiser-answer-key.csv (18 Dec 2026).
+window.TEAM_ROUTES = {
+  "1": [
+    "F2-Q02",
+    "F2-Q06",
+    "F2-Q16",
+    "F2-Q23",
+    "F2-Q26",
+    "F2-Q11",
+    "F2-Q21",
+    "F1-Q05",
+    "F1-Q19",
+    "F1-Q10",
+    "F1-Q11",
+    "F1-Q22",
+    "F1-Q13",
+    "F3-Q08",
+    "F3-Q11",
+    "F3-Q16"
+  ],
+  "2": [
+    "F1-Q10",
+    "F1-Q11",
+    "F1-Q22",
+    "F1-Q13",
+    "F1-Q05",
+    "F1-Q19",
+    "F3-Q08",
+    "F3-Q11",
+    "F3-Q16",
+    "F2-Q02",
+    "F2-Q06",
+    "F2-Q16",
+    "F2-Q23",
+    "F2-Q26",
+    "F2-Q11",
+    "F2-Q21"
+  ],
+  "3": [
+    "F3-Q08",
+    "F3-Q11",
+    "F3-Q16",
+    "F2-Q02",
+    "F2-Q06",
+    "F2-Q16",
+    "F2-Q23",
+    "F2-Q26",
+    "F2-Q11",
+    "F2-Q21",
+    "F1-Q05",
+    "F1-Q19",
+    "F1-Q10",
+    "F1-Q11",
+    "F1-Q22",
+    "F1-Q13"
+  ],
+  "4": [
+    "F2-Q11",
+    "F2-Q21",
+    "F2-Q02",
+    "F2-Q06",
+    "F2-Q16",
+    "F2-Q23",
+    "F2-Q26",
+    "F1-Q05",
+    "F1-Q19",
+    "F1-Q10",
+    "F1-Q11",
+    "F1-Q22",
+    "F1-Q13",
+    "F3-Q08",
+    "F3-Q11",
+    "F3-Q16"
+  ],
+  "5": [
+    "F1-Q02",
+    "F1-Q16",
+    "F1-Q18",
+    "F1-Q20",
+    "F1-Q23",
+    "F1-Q24",
+    "F1-Q26",
+    "F3-Q06",
+    "F3-Q07",
+    "F3-Q15",
+    "F2-Q05",
+    "F2-Q20",
+    "F2-Q25",
+    "F2-Q18",
+    "F2-Q13",
+    "F2-Q29"
+  ],
+  "6": [
+    "F2-Q13",
+    "F2-Q29",
+    "F2-Q05",
+    "F2-Q20",
+    "F2-Q25",
+    "F2-Q18",
+    "F1-Q02",
+    "F1-Q16",
+    "F1-Q18",
+    "F1-Q20",
+    "F1-Q23",
+    "F1-Q24",
+    "F1-Q26",
+    "F3-Q06",
+    "F3-Q07",
+    "F3-Q15"
+  ],
+  "7": [
+    "F3-Q15",
+    "F3-Q06",
+    "F3-Q07",
+    "F2-Q05",
+    "F2-Q20",
+    "F2-Q25",
+    "F2-Q18",
+    "F2-Q13",
+    "F2-Q29",
+    "F1-Q02",
+    "F1-Q16",
+    "F1-Q18",
+    "F1-Q20",
+    "F1-Q23",
+    "F1-Q24",
+    "F1-Q26"
+  ],
+  "8": [
+    "F2-Q18",
+    "F2-Q13",
+    "F2-Q29",
+    "F2-Q05",
+    "F2-Q20",
+    "F2-Q25",
+    "F1-Q02",
+    "F1-Q16",
+    "F1-Q18",
+    "F1-Q20",
+    "F1-Q23",
+    "F1-Q24",
+    "F1-Q26",
+    "F3-Q06",
+    "F3-Q07",
+    "F3-Q15"
+  ],
+  "9": [
+    "F3-Q02",
+    "F3-Q03",
+    "F3-Q05",
+    "F3-Q14",
+    "F2-Q01",
+    "F2-Q14",
+    "F2-Q27",
+    "F2-Q10",
+    "F2-Q28",
+    "F2-Q31",
+    "F1-Q03",
+    "F1-Q04",
+    "F1-Q17",
+    "F1-Q28",
+    "F1-Q08",
+    "F1-Q14"
+  ],
+  "10": [
+    "F1-Q03",
+    "F1-Q04",
+    "F1-Q17",
+    "F1-Q28",
+    "F1-Q08",
+    "F1-Q14",
+    "F3-Q02",
+    "F3-Q03",
+    "F3-Q05",
+    "F3-Q14",
+    "F2-Q01",
+    "F2-Q14",
+    "F2-Q27",
+    "F2-Q10",
+    "F2-Q28",
+    "F2-Q31"
+  ],
+  "11": [
+    "F2-Q10",
+    "F2-Q28",
+    "F2-Q31",
+    "F2-Q01",
+    "F2-Q14",
+    "F2-Q27",
+    "F1-Q03",
+    "F1-Q04",
+    "F1-Q17",
+    "F1-Q28",
+    "F1-Q08",
+    "F1-Q14",
+    "F3-Q02",
+    "F3-Q03",
+    "F3-Q05",
+    "F3-Q14"
+  ],
+  "12": [
+    "F3-Q14",
+    "F3-Q02",
+    "F3-Q03",
+    "F3-Q05",
+    "F2-Q01",
+    "F2-Q14",
+    "F2-Q27",
+    "F2-Q10",
+    "F2-Q28",
+    "F2-Q31",
+    "F1-Q03",
+    "F1-Q04",
+    "F1-Q17",
+    "F1-Q28",
+    "F1-Q08",
+    "F1-Q14"
+  ],
+  "13": [
+    "F3-Q09",
+    "F3-Q10",
+    "F3-Q12",
+    "F3-Q13",
+    "F1-Q12",
+    "F1-Q25",
+    "F1-Q01",
+    "F1-Q06",
+    "F1-Q21",
+    "F1-Q27",
+    "F2-Q08",
+    "F2-Q15",
+    "F2-Q17",
+    "F2-Q22",
+    "F2-Q07",
+    "F2-Q24"
+  ],
+  "14": [
+    "F1-Q12",
+    "F1-Q25",
+    "F1-Q01",
+    "F1-Q06",
+    "F1-Q21",
+    "F1-Q27",
+    "F2-Q08",
+    "F2-Q15",
+    "F2-Q17",
+    "F2-Q22",
+    "F2-Q07",
+    "F2-Q24",
+    "F3-Q09",
+    "F3-Q10",
+    "F3-Q12",
+    "F3-Q13"
+  ],
+  "15": [
+    "F2-Q08",
+    "F2-Q15",
+    "F2-Q17",
+    "F2-Q22",
+    "F2-Q07",
+    "F2-Q24",
+    "F3-Q09",
+    "F3-Q10",
+    "F3-Q12",
+    "F3-Q13",
+    "F1-Q12",
+    "F1-Q25",
+    "F1-Q01",
+    "F1-Q06",
+    "F1-Q21",
+    "F1-Q27"
+  ],
+  "16": [
+    "F1-Q27",
+    "F1-Q12",
+    "F1-Q25",
+    "F1-Q01",
+    "F1-Q06",
+    "F1-Q21",
+    "F2-Q08",
+    "F2-Q15",
+    "F2-Q17",
+    "F2-Q22",
+    "F2-Q07",
+    "F2-Q24",
+    "F3-Q09",
+    "F3-Q10",
+    "F3-Q12",
+    "F3-Q13"
   ]
 };
