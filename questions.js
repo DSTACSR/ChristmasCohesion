@@ -1,54 +1,36 @@
 window.QUESTION_SETS = {
   "A": [
     {
-      "question_id": "F2-Q02",
-      "question": "Find the nine pigment bottles in the display. Match each circle to a bottle by its colour and position, then read your letters from left to right to reveal a nine-letter word.",
-      "answer": "WHISPERER",
-      "difficulty": "Hard",
-      "floor": "2",
-      "marking_notes": "Match each circle to its bottle. Use its number to pick a letter, counting letters only. Read the letters from left to right.",
-      "points": 3,
-      "images": [
-        "question-images/F2-Q02-1.jpg"
-      ],
-      "hints": [
-        "hints/F2-Q02-1.jpg"
-      ],
-      "gallery": "Sacred Caves",
-      "hint_text": "Number = Position of Letter",
-      "number": 1
-    },
-    {
-      "question_id": "F2-Q06",
-      "question": "In what year were the Mogao Caves made a UNESCO World Heritage Site?",
-      "answer": "1987",
-      "difficulty": "Easy",
-      "floor": "2",
-      "marking_notes": "",
-      "points": 1,
-      "images": [],
-      "hints": [
-        "hints/F2-Q06-1.jpg"
-      ],
-      "gallery": "Sacred Caves",
-      "hint_text": "",
-      "number": 2
-    },
-    {
-      "question_id": "F2-Q16",
-      "question": "Sarita banners have a distinctive long, narrow shape and are adorned with motifs. Name the people who created this banner.",
-      "answer": "Toraja",
+      "question_id": "F2-Q05",
+      "question": "According to Legend, the Mogao Caves were founded in 366 by a monk named Lezun.\nWhat is the name of the monk who created the second cave?",
+      "answer": "Faliang",
       "difficulty": "Medium",
       "floor": "2",
+      "gallery": "Sacred Caves",
       "marking_notes": "",
       "points": 2,
       "images": [],
       "hints": [
-        "hints/F2-Q16-1.jpg"
+        "hints/F2-Q05-1.jpg"
       ],
-      "gallery": "Ancestors and Rituals",
       "hint_text": "",
-      "number": 3
+      "number": 1
+    },
+    {
+      "question_id": "F2-Q20",
+      "question": "The lid of the silver betel box is adorned with tortoises. How many tortoises are there?",
+      "answer": "19 or 25",
+      "difficulty": "Hard",
+      "floor": "2",
+      "gallery": "Ancestors and Rituals",
+      "marking_notes": "Accept either count per the review.",
+      "points": 3,
+      "images": [],
+      "hints": [
+        "hints/F2-Q20-1.jpg"
+      ],
+      "hint_text": "",
+      "number": 2
     },
     {
       "question_id": "F2-Q11",
@@ -56,6 +38,7 @@ window.QUESTION_SETS = {
       "answer": "Lotus",
       "difficulty": "Medium",
       "floor": "2",
+      "gallery": "Ancient Religions (The Kwan Im Thong Hood Cho Temple Gallery)",
       "marking_notes": "",
       "points": 2,
       "images": [
@@ -65,93 +48,90 @@ window.QUESTION_SETS = {
         "hints/F2-Q11-1.jpg",
         "hints/F2-Q11-2.jpg"
       ],
-      "gallery": "Ancient Religions (The Kwan Im Thong Hood Cho Temple Gallery)",
       "hint_text": "",
-      "number": 4
-    },
-    {
-      "question_id": "F2-Q18",
-      "question": "Which imported European biscuit brand had its logo misspelled on a piece of batik cloth?",
-      "answer": "Marie Biscuit",
-      "difficulty": "Medium",
-      "floor": "2",
-      "marking_notes": "Accept “Marie” or “Marie Biscuit”.",
-      "points": 2,
-      "images": [],
-      "hints": [
-        "hints/F2-Q18-1.jpg"
-      ],
-      "gallery": "Christian Art",
-      "hint_text": "",
-      "number": 5
+      "number": 3
     },
     {
       "question_id": "F2-Q21",
       "question": "Name the 3 types of art materials which the artist used to create this piece of art.",
       "answer": "Watercolour, ink and paper",
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "floor": "2",
+      "gallery": "Christian Art",
       "marking_notes": "Require all three materials in any order.",
-      "points": 2,
+      "points": 3,
       "images": [
         "question-images/F2-Q21-1.jpg"
       ],
       "hints": [
         "hints/F2-Q21-1.jpg"
       ],
-      "gallery": "Christian Art",
+      "hint_text": "",
+      "number": 4
+    },
+    {
+      "question_id": "F2-Q28",
+      "question": "Complete the blanks. The Safavid dynasty was founded in ______ and ended in _______.",
+      "answer": "1501 and 1736",
+      "difficulty": "Medium",
+      "floor": "2",
+      "gallery": "Islamic Art",
+      "marking_notes": "Require both years in that order.",
+      "points": 2,
+      "images": [],
+      "hints": [
+        "hints/F2-Q28-1.jpg"
+      ],
+      "hint_text": "",
+      "number": 5
+    },
+    {
+      "question_id": "F2-Q29",
+      "question": "Selecting the right wood is crucial to qin making. Name one type of wood typically used to make the top piece of a qin.",
+      "answer": "Chinese fir or parasol trees",
+      "difficulty": "Medium",
+      "floor": "2",
+      "gallery": "Elegant Sounds",
+      "marking_notes": "Accept Chinese fir, parasol tree or parasol trees.",
+      "points": 2,
+      "images": [],
+      "hints": [
+        "hints/F2-Q29-1.jpg"
+      ],
       "hint_text": "",
       "number": 6
     },
     {
-      "question_id": "F2-Q31",
-      "question": "What are the two men in the tiled panel having a contest about?",
-      "answer": "Poetry",
+      "question_id": "F1-Q04",
+      "question": "There is a turquoise-glazed jar displayed. Which empire is it from?",
+      "answer": "Abbasid",
       "difficulty": "Medium",
-      "floor": "2",
+      "floor": "1",
+      "gallery": "Tang Shipwreck",
       "marking_notes": "",
       "points": 2,
-      "images": [
-        "question-images/F2-Q31-1.jpg"
-      ],
+      "images": [],
       "hints": [
-        "hints/F2-Q31-1.jpg"
+        "hints/F1-Q04-1.jpg"
       ],
-      "gallery": "Islamic Art",
       "hint_text": "",
       "number": 7
     },
     {
-      "question_id": "F2-Q13",
-      "question": "To make a qin, a filler base is applied to the wooden body before lacquering to protect the wood and enhance the timbre. Find the qin made with a special \"Eight Treasures Ash\". What colour is the left most treasure?",
-      "answer": "White",
-      "difficulty": "Easy",
-      "floor": "2",
+      "question_id": "F1-Q05",
+      "question": "How many white ceramics were found in the Tang shipwreck?",
+      "answer": "300",
+      "difficulty": "Medium",
+      "floor": "1",
+      "gallery": "Tang Shipwreck",
       "marking_notes": "",
-      "points": 1,
+      "points": 2,
       "images": [],
       "hints": [
-        "hints/F2-Q13-1.jpg"
+        "hints/F1-Q05-1.jpg"
       ],
-      "gallery": "Elegant Sounds",
       "hint_text": "",
       "number": 8
-    },
-    {
-      "question_id": "F1-Q07",
-      "question": "Mirror with cosmological decoration (2005.1.00849). There are four mythical creatures engraved which are believed to ward off bad luck. Which mythical creature is engraved above the centre of the mirror?",
-      "answer": "Black Turtle",
-      "difficulty": "Hard",
-      "floor": "1",
-      "marking_notes": "",
-      "points": 3,
-      "images": [],
-      "hints": [
-        "hints/F1-Q07-1.jpg"
-      ],
-      "gallery": "Tang Shipwreck",
-      "hint_text": "",
-      "number": 9
     },
     {
       "question_id": "F1-Q10",
@@ -159,31 +139,31 @@ window.QUESTION_SETS = {
       "answer": "Jester",
       "difficulty": "Medium",
       "floor": "1",
+      "gallery": "Maritime Trade",
       "marking_notes": "",
       "points": 2,
       "images": [],
       "hints": [
         "hints/F1-Q10-1.jpg"
       ],
-      "gallery": "Maritime Trade",
       "hint_text": "",
-      "number": 10
+      "number": 9
     },
     {
-      "question_id": "F1-Q22",
-      "question": "Find the wedding procession from Batavia/Surabaya. How many figures are in the procession?",
-      "answer": "73",
-      "difficulty": "Hard",
+      "question_id": "F1-Q11",
+      "question": "Exports of Chinese ceramics to Southeast Asia stopped suddenly between ___ and 1480.",
+      "answer": "1350",
+      "difficulty": "Medium",
       "floor": "1",
+      "gallery": "Maritime Trade",
       "marking_notes": "",
-      "points": 3,
+      "points": 2,
       "images": [],
       "hints": [
-        "hints/F1-Q22-1.jpg"
+        "hints/F1-Q11-1.jpg"
       ],
-      "gallery": "Maritime Trade",
       "hint_text": "",
-      "number": 11
+      "number": 10
     },
     {
       "question_id": "F1-Q13",
@@ -191,13 +171,29 @@ window.QUESTION_SETS = {
       "answer": "3 or 5",
       "difficulty": "Easy",
       "floor": "1",
-      "marking_notes": "",
+      "gallery": "Court and Company",
+      "marking_notes": "Accept either count.",
       "points": 1,
       "images": [],
       "hints": [
         "hints/F1-Q13-1.jpg"
       ],
+      "hint_text": "",
+      "number": 11
+    },
+    {
+      "question_id": "F1-Q14",
+      "question": "Table 2013-00603. The tabletop features a European crest that is possibly from which family of Germany?",
+      "answer": "Grieben",
+      "difficulty": "Hard",
+      "floor": "1",
       "gallery": "Court and Company",
+      "marking_notes": "",
+      "points": 3,
+      "images": [],
+      "hints": [
+        "hints/F1-Q14-1.jpg"
+      ],
       "hint_text": "",
       "number": 12
     },
@@ -207,13 +203,13 @@ window.QUESTION_SETS = {
       "answer": "Qilin and phoenix",
       "difficulty": "Hard",
       "floor": "3",
+      "gallery": "Ceramics",
       "marking_notes": "",
       "points": 3,
       "images": [],
       "hints": [
         "hints/F3-Q08-1.jpg"
       ],
-      "gallery": "Ceramics",
       "hint_text": "",
       "number": 13
     },
@@ -223,13 +219,13 @@ window.QUESTION_SETS = {
       "answer": "Three-quarters full",
       "difficulty": "Medium",
       "floor": "3",
+      "gallery": "Ceramics",
       "marking_notes": "Accept three-quarters, ¾ or 75%.",
       "points": 2,
       "images": [],
       "hints": [
         "hints/F3-Q11-1.jpg"
       ],
-      "gallery": "Ceramics",
       "hint_text": "",
       "number": 14
     },
@@ -239,47 +235,47 @@ window.QUESTION_SETS = {
       "answer": "Grapes",
       "difficulty": "Easy",
       "floor": "3",
+      "gallery": "Design",
       "marking_notes": "",
       "points": 1,
       "images": [],
       "hints": [
         "hints/F3-Q16-1.jpg"
       ],
-      "gallery": "Design",
       "hint_text": "",
       "number": 15
     },
     {
-      "question_id": "F3-Q02",
-      "question": "Betel chewing was an important cultural practice in many communities. What is the Malay name for the box used to hold betel?",
-      "answer": "Celepa",
+      "question_id": "F3-Q03",
+      "question": "Look for the artefact bearing the number 2015-00505. Can you identify this traditional weapon and its accompanying accessory?",
+      "answer": "Kris and scabbard",
       "difficulty": "Medium",
       "floor": "3",
+      "gallery": "Jewellery",
       "marking_notes": "",
       "points": 2,
       "images": [],
       "hints": [
-        "hints/F3-Q02-1.jpg"
+        "hints/F3-Q03-1.jpg"
       ],
-      "gallery": "Jewellery",
       "hint_text": "",
       "number": 16
     }
   ],
   "B": [
     {
-      "question_id": "F1-Q02",
-      "question": "There are three stem cups displayed together. One has a duck, one a dragon. What is the last creature?",
-      "answer": "Fish",
-      "difficulty": "Easy",
+      "question_id": "F1-Q16",
+      "question": "I'm a fish, but my scales don't protect me. Instead, they break things down into smaller bits. What am I?",
+      "answer": "Grater in the form of a fish or grater",
+      "difficulty": "Medium",
       "floor": "1",
-      "marking_notes": "",
-      "points": 1,
+      "gallery": "Tang Shipwreck",
+      "marking_notes": "Accept “grater” on its own.",
+      "points": 2,
       "images": [],
       "hints": [
-        "hints/F1-Q02-1.jpg"
+        "hints/F1-Q16-1.jpg"
       ],
-      "gallery": "Tang Shipwreck",
       "hint_text": "",
       "number": 1
     },
@@ -289,31 +285,63 @@ window.QUESTION_SETS = {
       "answer": "Middle East or Iran",
       "difficulty": "Medium",
       "floor": "1",
+      "gallery": "Tang Shipwreck",
       "marking_notes": "",
       "points": 2,
       "images": [],
       "hints": [
         "hints/F1-Q20-1.jpg"
       ],
-      "gallery": "Tang Shipwreck",
       "hint_text": "",
       "number": 2
+    },
+    {
+      "question_id": "F1-Q23",
+      "question": "Find the painting of the barber shop. How many people are at the barber shop?",
+      "answer": "5",
+      "difficulty": "Medium",
+      "floor": "1",
+      "gallery": "Maritime Trade",
+      "marking_notes": "",
+      "points": 2,
+      "images": [],
+      "hints": [
+        "hints/F1-Q23-1.jpg"
+      ],
+      "hint_text": "",
+      "number": 3
     },
     {
       "question_id": "F1-Q24",
       "question": "Which Dutch family’s coat of arms adorns this Japanese lacquer dish, commissioned in the late 17th or early 18th century?",
       "answer": "de Muinck family, Muinck family or Muinck",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "floor": "1",
+      "gallery": "Maritime Trade",
       "marking_notes": "Accept any of the three reviewed variants.",
-      "points": 3,
+      "points": 2,
       "images": [],
       "hints": [
         "hints/F1-Q24-1.jpg"
       ],
-      "gallery": "Maritime Trade",
       "hint_text": "",
-      "number": 3
+      "number": 4
+    },
+    {
+      "question_id": "F1-Q25",
+      "question": "A chess set from India crafted more for display than for play — what are the three materials am I made of?",
+      "answer": "Wood, ivory and metal",
+      "difficulty": "Hard",
+      "floor": "1",
+      "gallery": "Court and Company",
+      "marking_notes": "Require all three materials in any order.",
+      "points": 3,
+      "images": [],
+      "hints": [
+        "hints/F1-Q25-1.jpg"
+      ],
+      "hint_text": "",
+      "number": 5
     },
     {
       "question_id": "F1-Q26",
@@ -321,47 +349,47 @@ window.QUESTION_SETS = {
       "answer": "Mother-of-pearl or silver",
       "difficulty": "Medium",
       "floor": "1",
+      "gallery": "Court and Company",
       "marking_notes": "Accept either material.",
       "points": 2,
       "images": [],
       "hints": [
         "hints/F1-Q26-1.jpg"
       ],
-      "gallery": "Court and Company",
       "hint_text": "",
-      "number": 4
+      "number": 6
     },
     {
       "question_id": "F3-Q06",
       "question": "Some treasures travel far beyond their place of origin before finding their way into history. Seek out the artefact numbered 1993-01536. Can you identify the province in China where it was discovered?",
       "answer": "Shandong province",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "floor": "3",
+      "gallery": "Ceramics",
       "marking_notes": "",
-      "points": 3,
+      "points": 2,
       "images": [],
       "hints": [
         "hints/F3-Q06-1.jpg"
       ],
-      "gallery": "Ceramics",
       "hint_text": "",
-      "number": 5
+      "number": 7
     },
     {
       "question_id": "F3-Q07",
-      "question": "Before clay could become ceramic, it had to endure the heat of the kiln. Across different regions, artisans developed unique ways of firing their creations. Can you name one type of kiln featured in this gallery?",
+      "question": "Before clay could become ceramic, it had to endure the heat of the kiln. Across different regions, artisans developed unique ways of firing their creations.Can you name one type of kiln featured in this gallery?",
       "answer": "Mantou, dragon, egg-shaped or egg",
       "difficulty": "Medium",
       "floor": "3",
+      "gallery": "Ceramics",
       "marking_notes": "Accept any one type, including “egg”.",
       "points": 2,
       "images": [],
       "hints": [
         "hints/F3-Q07-1.jpg"
       ],
-      "gallery": "Ceramics",
       "hint_text": "",
-      "number": 6
+      "number": 8
     },
     {
       "question_id": "F3-Q15",
@@ -369,95 +397,81 @@ window.QUESTION_SETS = {
       "answer": "Mosque",
       "difficulty": "Easy",
       "floor": "3",
+      "gallery": "Design",
       "marking_notes": "",
       "points": 1,
       "images": [],
       "hints": [
         "hints/F3-Q15-1.jpg"
       ],
-      "gallery": "Design",
-      "hint_text": "",
-      "number": 7
-    },
-    {
-      "question_id": "F3-Q02",
-      "question": "Betel chewing was an important cultural practice in many communities. What is the Malay name for the box used to hold betel?",
-      "answer": "Celepa",
-      "difficulty": "Medium",
-      "floor": "3",
-      "marking_notes": "",
-      "points": 2,
-      "images": [],
-      "hints": [
-        "hints/F3-Q02-1.jpg"
-      ],
-      "gallery": "Jewellery",
-      "hint_text": "",
-      "number": 8
-    },
-    {
-      "question_id": "F2-Q04",
-      "question": "How many northern Mogao Caves are there today?",
-      "answer": "243",
-      "difficulty": "Medium",
-      "floor": "2",
-      "marking_notes": "",
-      "points": 2,
-      "images": [],
-      "hints": [
-        "hints/F2-Q04-1.jpg"
-      ],
-      "gallery": "Sacred Caves",
       "hint_text": "",
       "number": 9
     },
     {
-      "question_id": "F2-Q05",
-      "question": "According to Legend, the Mogao Caves were founded in 366 by a monk named Lezun.\nWhat is the name of the monk who created the second cave?",
-      "answer": "Faliang",
-      "difficulty": "Medium",
-      "floor": "2",
+      "question_id": "F3-Q05",
+      "question": "Qing noblewomen adorned themselves with elaborate accessories. Can you find and name the accessory found in this gallery?",
+      "answer": "Fingernail guard",
+      "difficulty": "Hard",
+      "floor": "3",
+      "gallery": "Jewellery",
       "marking_notes": "",
-      "points": 2,
+      "points": 3,
       "images": [],
       "hints": [
-        "hints/F2-Q05-1.jpg"
+        "hints/F3-Q05-1.jpg"
       ],
-      "gallery": "Sacred Caves",
       "hint_text": "",
       "number": 10
     },
     {
-      "question_id": "F2-Q20",
-      "question": "The lid of the silver betel box is adorned with tortoises. How many tortoises are there?",
-      "answer": "19 or 25",
+      "question_id": "F2-Q02",
+      "question": "From locally sourced ochre to costly imported lapis lazuli, the painters and sculptors of Mogao employed a wide range of mineral pigments to bring their creations to life. Gold was sometimes applied to accentuate important details, while organic colourants created subtle variations in tone.\n\nDecipher the nine-letter word hidden within this display. You need not unscramble.",
+      "answer": "WHISPERER",
       "difficulty": "Hard",
       "floor": "2",
-      "marking_notes": "Accept either count per the review.",
+      "gallery": "Sacred Caves",
+      "marking_notes": "Match each circle to its bottle. Use its number to pick a letter, counting letters only. Read the letters from left to right.",
       "points": 3,
-      "images": [],
-      "hints": [
-        "hints/F2-Q20-1.jpg"
+      "images": [
+        "question-images/F2-Q02-1.jpg"
       ],
-      "gallery": "Ancestors and Rituals",
-      "hint_text": "",
+      "hints": [
+        "hints/F2-Q02-1.jpg"
+      ],
+      "hint_text": "Number = Position of Letter",
       "number": 11
     },
     {
-      "question_id": "F2-Q18",
-      "question": "Which imported European biscuit brand had its logo misspelled on a piece of batik cloth?",
-      "answer": "Marie Biscuit",
+      "question_id": "F2-Q16",
+      "question": "Sarita Banners have a distinctive long and narrow shape, and are adorned with motifs. Name the people who created this Banner?'",
+      "answer": "Toraja",
       "difficulty": "Medium",
       "floor": "2",
-      "marking_notes": "Accept “Marie” or “Marie Biscuit”.",
+      "gallery": "Ancestors and Rituals",
+      "marking_notes": "",
       "points": 2,
+      "images": [],
+      "hints": [
+        "hints/F2-Q16-1.jpg"
+      ],
+      "hint_text": "",
+      "number": 12
+    },
+    {
+      "question_id": "F2-Q18",
+      "question": "Which logo of an imported European treat was misspelled on a piece of batik cloth?",
+      "answer": "Marie Biscuit or Marie",
+      "difficulty": "Hard",
+      "floor": "2",
+      "gallery": "Christian Art",
+      "marking_notes": "Accept either name.",
+      "points": 3,
       "images": [],
       "hints": [
         "hints/F2-Q18-1.jpg"
       ],
-      "gallery": "Christian Art",
       "hint_text": "",
-      "number": 12
+      "number": 13
     },
     {
       "question_id": "F2-Q13",
@@ -465,45 +479,32 @@ window.QUESTION_SETS = {
       "answer": "White",
       "difficulty": "Easy",
       "floor": "2",
+      "gallery": "Elegant Sounds",
       "marking_notes": "",
       "points": 1,
       "images": [],
       "hints": [
         "hints/F2-Q13-1.jpg"
       ],
-      "gallery": "Elegant Sounds",
-      "hint_text": "",
-      "number": 13
-    },
-    {
-      "question_id": "F2-Q29",
-      "question": "Name one type of wood typically used to make the top piece of a qin.",
-      "answer": "Chinese fir or parasol wood",
-      "difficulty": "Medium",
-      "floor": "2",
-      "marking_notes": "Accept Chinese fir, parasol wood or parasol tree.",
-      "points": 2,
-      "images": [],
-      "hints": [
-        "hints/F2-Q29-1.jpg"
-      ],
-      "gallery": "Elegant Sounds",
       "hint_text": "",
       "number": 14
     },
     {
-      "question_id": "F2-Q36",
-      "question": "Find the painting of a man divided into three regions. In which tradition of art did this type of painting become popular?",
-      "answer": "Jain",
+      "question_id": "F2-Q11",
+      "question": "Flora and fauna are common motifs used in ancient artifacts. Born in mud, immortalised in stone.\nI bloom on a post where no seeds were sown.\n\nWhat am I?",
+      "answer": "Lotus",
       "difficulty": "Medium",
       "floor": "2",
+      "gallery": "Ancient Religions (The Kwan Im Thong Hood Cho Temple Gallery)",
       "marking_notes": "",
       "points": 2,
-      "images": [],
-      "hints": [
-        "hints/F2-Q36-1.jpg"
+      "images": [
+        "question-images/F2-Q11-1.jpg"
       ],
-      "gallery": "Ancient Religions (The Kwan Im Thong Hood Cho Temple Gallery)",
+      "hints": [
+        "hints/F2-Q11-1.jpg",
+        "hints/F2-Q11-2.jpg"
+      ],
       "hint_text": "",
       "number": 15
     },
@@ -513,6 +514,7 @@ window.QUESTION_SETS = {
       "answer": "Poetry",
       "difficulty": "Medium",
       "floor": "2",
+      "gallery": "Islamic Art",
       "marking_notes": "",
       "points": 2,
       "images": [
@@ -521,7 +523,6 @@ window.QUESTION_SETS = {
       "hints": [
         "hints/F2-Q31-1.jpg"
       ],
-      "gallery": "Islamic Art",
       "hint_text": "",
       "number": 16
     }
@@ -533,13 +534,13 @@ window.QUESTION_SETS = {
       "answer": "Celepa",
       "difficulty": "Medium",
       "floor": "3",
+      "gallery": "Jewellery",
       "marking_notes": "",
       "points": 2,
       "images": [],
       "hints": [
         "hints/F3-Q02-1.jpg"
       ],
-      "gallery": "Jewellery",
       "hint_text": "",
       "number": 1
     },
@@ -549,13 +550,13 @@ window.QUESTION_SETS = {
       "answer": "Kris and scabbard",
       "difficulty": "Medium",
       "floor": "3",
+      "gallery": "Jewellery",
       "marking_notes": "",
       "points": 2,
       "images": [],
       "hints": [
         "hints/F3-Q03-1.jpg"
       ],
-      "gallery": "Jewellery",
       "hint_text": "",
       "number": 2
     },
@@ -565,45 +566,45 @@ window.QUESTION_SETS = {
       "answer": "Turkish, Arabic and Persian",
       "difficulty": "Hard",
       "floor": "3",
+      "gallery": "Design",
       "marking_notes": "",
       "points": 3,
       "images": [],
       "hints": [
         "hints/F3-Q14-1.jpg"
       ],
-      "gallery": "Design",
       "hint_text": "",
       "number": 3
     },
     {
-      "question_id": "F3-Q10",
-      "question": "Porcelain was not only used to create decorative objects but also brought to life through musical instruments. Can you identify the musical instrument made from porcelain?",
-      "answer": "Flute",
-      "difficulty": "Easy",
+      "question_id": "F3-Q12",
+      "question": "Look closely at the artwork titled Theatre Scenes. Can you identify one of the famous novels depicted in its scenes?",
+      "answer": "Romance of the Three Kingdoms or Romance of the Western Chamber",
+      "difficulty": "Hard",
       "floor": "3",
-      "marking_notes": "",
-      "points": 1,
+      "gallery": "Ceramics",
+      "marking_notes": "Accept either title.",
+      "points": 3,
       "images": [],
       "hints": [
-        "hints/F3-Q10-1.jpg"
+        "hints/F3-Q12-1.jpg"
       ],
-      "gallery": "Ceramics",
       "hint_text": "",
       "number": 4
     },
     {
       "question_id": "F2-Q01",
-      "question": "Tens of thousands of manuscripts, paintings and textiles were discovered in Cave 17 at Dunhuang in 1900. What is Cave 17 known as? ______ Cave.",
+      "question": "The  last Dunhuang cave were constructed in the 14th century. More than five centuries later, in 1900, tens of thousands of ancient manuscripts, documents, painting, and textiles were discovered in Cave 17.\n\nWhat is Cave 17 known as ______ Cave?",
       "answer": "Library Cave or Library",
       "difficulty": "Easy",
       "floor": "2",
+      "gallery": "Sacred Caves",
       "marking_notes": "Accept either form.",
       "points": 1,
       "images": [],
       "hints": [
         "hints/F2-Q01-1.jpg"
       ],
-      "gallery": "Sacred Caves",
       "hint_text": "",
       "number": 5
     },
@@ -613,38 +614,23 @@ window.QUESTION_SETS = {
       "answer": "Betel Chewing",
       "difficulty": "Easy",
       "floor": "2",
+      "gallery": "Ancestors and Rituals",
       "marking_notes": "",
       "points": 1,
       "images": [],
       "hints": [
         "hints/F2-Q14-1.jpg"
       ],
-      "gallery": "Ancestors and Rituals",
       "hint_text": "",
       "number": 6
     },
     {
-      "question_id": "F2-Q35",
-      "question": "Mounted high on the wall is the composite façade of a granary called a sopo. The Batak people who made it come from where?",
-      "answer": "Sumatra",
-      "difficulty": "Medium",
-      "floor": "2",
-      "marking_notes": "",
-      "points": 2,
-      "images": [],
-      "hints": [
-        "hints/F2-Q35-1.jpg"
-      ],
-      "gallery": "Ancestors and Rituals",
-      "hint_text": "",
-      "number": 7
-    },
-    {
       "question_id": "F2-Q27",
-      "question": "Four statements describe the bronze crosses of the Church of the East. Identify the false statement.\n\nA. They were made in northwest China during the Yuan dynasty.\nB. Loops on their backs suggest they were worn on the body.\nC. Their designs incorporated Christian and Buddhist symbols.\nD. Their geometrical animal motifs were believed to be inspired by Japanese art.",
+      "question": "Four statements describe the bronze crosses of the Church of the East. Identify the false statement. A. They were made in northwest China during the Yuan dynasty. B. Loops on their backs suggest they were worn on the body. C. Their designs incorporated Christian and Buddhist symbols. D. Their geometrical animal motifs were believed to be inspired by Japanese art.",
       "answer": "D",
       "difficulty": "Hard",
       "floor": "2",
+      "gallery": "Christian Art",
       "marking_notes": "D is the false statement.",
       "points": 3,
       "images": [
@@ -653,92 +639,72 @@ window.QUESTION_SETS = {
       "hints": [
         "hints/F2-Q27-1.jpg"
       ],
-      "gallery": "Christian Art",
       "hint_text": "",
-      "number": 8
+      "number": 7
     },
     {
       "question_id": "F2-Q10",
-      "question": "Muhamad Zaman created the Virgin and Child painting. Which community was this painting likely commissioned for?",
+      "question": "Muhamad Zaman created the \"Virgin and Child\" painting. Which community was this painting likely comissioned for?",
       "answer": "Armenian",
       "difficulty": "Medium",
       "floor": "2",
+      "gallery": "Islamic Art",
       "marking_notes": "",
       "points": 2,
       "images": [],
       "hints": [
         "hints/F2-Q10-1.jpg"
       ],
-      "gallery": "Islamic Art",
+      "hint_text": "",
+      "number": 8
+    },
+    {
+      "question_id": "F2-Q36",
+      "question": "There is a painting of a man who is divided into three regions. This type of painting became very popular in _____ art?",
+      "answer": "Jain",
+      "difficulty": "Medium",
+      "floor": "2",
+      "gallery": "Ancient Religions (The Kwan Im Thong Hood Cho Temple Gallery)",
+      "marking_notes": "",
+      "points": 2,
+      "images": [],
+      "hints": [
+        "hints/F2-Q36-1.jpg"
+      ],
       "hint_text": "",
       "number": 9
     },
     {
-      "question_id": "F2-Q28",
-      "question": "Complete the blanks. The Safavid dynasty was founded in ______ and ended in _______.",
-      "answer": "1501 and 1736",
-      "difficulty": "Hard",
-      "floor": "2",
-      "marking_notes": "Require both years in that order.",
-      "points": 3,
-      "images": [],
-      "hints": [
-        "hints/F2-Q28-1.jpg"
-      ],
-      "gallery": "Islamic Art",
-      "hint_text": "",
-      "number": 10
-    },
-    {
-      "question_id": "F2-Q11",
-      "question": "Flora and fauna are common motifs used in ancient artifacts. Born in mud, immortalised in stone.\nI bloom on a post where no seeds were sown.\n\nWhat am I?",
-      "answer": "Lotus",
-      "difficulty": "Medium",
-      "floor": "2",
-      "marking_notes": "",
-      "points": 2,
-      "images": [
-        "question-images/F2-Q11-1.jpg"
-      ],
-      "hints": [
-        "hints/F2-Q11-1.jpg",
-        "hints/F2-Q11-2.jpg"
-      ],
-      "gallery": "Ancient Religions (The Kwan Im Thong Hood Cho Temple Gallery)",
-      "hint_text": "",
-      "number": 11
-    },
-    {
       "question_id": "F2-Q30",
-      "question": "What type of wood is typically used to make the bottom piece of a qin?",
+      "question": "Selecting the right wood is crucial to qin making. What is the bottom piece is usually made out of?",
       "answer": "catalpa",
       "difficulty": "Medium",
       "floor": "2",
+      "gallery": "Elegant Sounds",
       "marking_notes": "",
       "points": 2,
       "images": [],
       "hints": [
         "hints/F2-Q30-1.jpg"
       ],
-      "gallery": "Elegant Sounds",
       "hint_text": "",
-      "number": 12
+      "number": 10
     },
     {
       "question_id": "F1-Q03",
-      "question": "There are five of me displayed together, and I am used for fishing. What am I?",
-      "answer": "Fishing net weights",
+      "question": "There are 5 of me displayed together and I am used for fishing. What am I?",
+      "answer": "Fishing net weights or weights",
       "difficulty": "Medium",
       "floor": "1",
-      "marking_notes": "",
+      "gallery": "Tang Shipwreck",
+      "marking_notes": "Accept “weights” on its own.",
       "points": 2,
       "images": [],
       "hints": [
         "hints/F1-Q03-1.jpg"
       ],
-      "gallery": "Tang Shipwreck",
       "hint_text": "",
-      "number": 13
+      "number": 11
     },
     {
       "question_id": "F1-Q28",
@@ -746,45 +712,77 @@ window.QUESTION_SETS = {
       "answer": "Square or square design",
       "difficulty": "Medium",
       "floor": "1",
+      "gallery": "Tang Shipwreck",
       "marking_notes": "Accept either reviewed wording.",
       "points": 2,
       "images": [],
       "hints": [
         "hints/F1-Q28-1.jpg"
       ],
-      "gallery": "Tang Shipwreck",
+      "hint_text": "",
+      "number": 12
+    },
+    {
+      "question_id": "F1-Q08",
+      "question": "There is a keg depicting a ___ sitting on a barrel.",
+      "answer": "Dutchman",
+      "difficulty": "Medium",
+      "floor": "1",
+      "gallery": "Maritime Trade",
+      "marking_notes": "",
+      "points": 2,
+      "images": [],
+      "hints": [
+        "hints/F1-Q08-1.jpg"
+      ],
+      "hint_text": "",
+      "number": 13
+    },
+    {
+      "question_id": "F1-Q21",
+      "question": "Adorned with intricate brass and silver designs, this Japanese weapon holds a foral secret. Can you uncover the flower?",
+      "answer": "Chrysanthemums",
+      "difficulty": "Medium",
+      "floor": "1",
+      "gallery": "Maritime Trade",
+      "marking_notes": "",
+      "points": 2,
+      "images": [],
+      "hints": [
+        "hints/F1-Q21-1.jpg"
+      ],
       "hint_text": "",
       "number": 14
     },
     {
-      "question_id": "F1-Q31",
-      "question": "Find the painting of the barber shop. How many people are playing musical instruments?",
-      "answer": "2",
+      "question_id": "F1-Q12",
+      "question": "There is a shield on display from 18th-century India. It has painted scenes showing a ___.",
+      "answer": "Royal hunt",
       "difficulty": "Medium",
       "floor": "1",
+      "gallery": "Court and Company",
       "marking_notes": "",
       "points": 2,
       "images": [],
       "hints": [
-        "hints/F1-Q31-1.jpg"
+        "hints/F1-Q12-1.jpg"
       ],
-      "gallery": "Maritime Trade",
       "hint_text": "",
       "number": 15
     },
     {
-      "question_id": "F1-Q30",
-      "question": "Find the elaborate chess set from India. Which animal is depicted in the king or queen piece?",
-      "answer": "Elephant",
-      "difficulty": "Medium",
+      "question_id": "F1-Q14",
+      "question": "Table 2013-00603. The tabletop features a European crest that is possibly from which family of Germany?",
+      "answer": "Grieben",
+      "difficulty": "Hard",
       "floor": "1",
+      "gallery": "Court and Company",
       "marking_notes": "",
-      "points": 2,
+      "points": 3,
       "images": [],
       "hints": [
-        "hints/F1-Q30-1.jpg"
+        "hints/F1-Q14-1.jpg"
       ],
-      "gallery": "Court and Company",
       "hint_text": "",
       "number": 16
     }
@@ -792,17 +790,17 @@ window.QUESTION_SETS = {
   "D": [
     {
       "question_id": "F3-Q09",
-      "question": "Look closely at the Chrysanthemum Dish. Name any two distinct colours used for its blossoms.",
-      "answer": "Any two distinct colours from yellow, red, pink and white",
-      "difficulty": "Hard",
+      "question": "Take a closer look at the Chrysanthemum Dish and admire the delicate blooms that adorn its surface. Can you identify one of the hues that grace these blossoms?",
+      "answer": "Yellow / Red / Pink / White",
+      "difficulty": "Medium",
       "floor": "3",
-      "marking_notes": "Require two different colours from the listed four, in any order.",
-      "points": 3,
+      "gallery": "Ceramics",
+      "marking_notes": "Accept any one of yellow, red, pink or white. One hue is sufficient.",
+      "points": 2,
       "images": [],
       "hints": [
         "hints/F3-Q09-1.jpg"
       ],
-      "gallery": "Ceramics",
       "hint_text": "",
       "number": 1
     },
@@ -812,29 +810,29 @@ window.QUESTION_SETS = {
       "answer": "Colour, style",
       "difficulty": "Medium",
       "floor": "3",
+      "gallery": "Design",
       "marking_notes": "",
       "points": 2,
       "images": [],
       "hints": [
         "hints/F3-Q13-1.jpg"
       ],
-      "gallery": "Design",
       "hint_text": "",
       "number": 2
     },
     {
-      "question_id": "F3-Q15",
-      "question": "Architecture offers a glimpse into the grandeur of the Ottoman Empire. Seek out the piece bearing the number 2022-00483. What place of worship is brought to life in this creation?",
-      "answer": "Mosque",
-      "difficulty": "Easy",
+      "question_id": "F3-Q14",
+      "question": "The Ottoman Empire was home to a rich linguistic and cultural heritage. Can you name the three languages commonly used by the Ottomans?",
+      "answer": "Turkish, Arabic and Persian",
+      "difficulty": "Hard",
       "floor": "3",
+      "gallery": "Design",
       "marking_notes": "",
-      "points": 1,
+      "points": 3,
       "images": [],
       "hints": [
-        "hints/F3-Q15-1.jpg"
+        "hints/F3-Q14-1.jpg"
       ],
-      "gallery": "Design",
       "hint_text": "",
       "number": 3
     },
@@ -844,13 +842,13 @@ window.QUESTION_SETS = {
       "answer": "Fingernail guard",
       "difficulty": "Hard",
       "floor": "3",
+      "gallery": "Jewellery",
       "marking_notes": "",
       "points": 3,
       "images": [],
       "hints": [
         "hints/F3-Q05-1.jpg"
       ],
-      "gallery": "Jewellery",
       "hint_text": "",
       "number": 4
     },
@@ -860,13 +858,13 @@ window.QUESTION_SETS = {
       "answer": "Royal hunt",
       "difficulty": "Medium",
       "floor": "1",
+      "gallery": "Court and Company",
       "marking_notes": "",
       "points": 2,
       "images": [],
       "hints": [
         "hints/F1-Q12-1.jpg"
       ],
-      "gallery": "Court and Company",
       "hint_text": "",
       "number": 5
     },
@@ -874,17 +872,33 @@ window.QUESTION_SETS = {
       "question_id": "F1-Q25",
       "question": "A chess set from India crafted more for display than for play — what are the three materials am I made of?",
       "answer": "Wood, ivory and metal",
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "floor": "1",
+      "gallery": "Court and Company",
       "marking_notes": "Require all three materials in any order.",
-      "points": 2,
+      "points": 3,
       "images": [],
       "hints": [
         "hints/F1-Q25-1.jpg"
       ],
-      "gallery": "Court and Company",
       "hint_text": "",
       "number": 6
+    },
+    {
+      "question_id": "F1-Q06",
+      "question": "Bowl with knobbed cover, China Yue kilns around the 830s. They are believed to have been used to hold ___ for tea preparation.",
+      "answer": "Salt",
+      "difficulty": "Medium",
+      "floor": "1",
+      "gallery": "Tang Shipwreck",
+      "marking_notes": "",
+      "points": 2,
+      "images": [],
+      "hints": [
+        "hints/F1-Q06-1.jpg"
+      ],
+      "hint_text": "",
+      "number": 7
     },
     {
       "question_id": "F1-Q18",
@@ -892,63 +906,63 @@ window.QUESTION_SETS = {
       "answer": "Fragment of a jar packed with Changsha bowls or jar",
       "difficulty": "Hard",
       "floor": "1",
+      "gallery": "Tang Shipwreck",
       "marking_notes": "Accept “jar” on its own.",
       "points": 3,
       "images": [],
       "hints": [
         "hints/F1-Q18-1.jpg"
       ],
-      "gallery": "Tang Shipwreck",
       "hint_text": "",
-      "number": 7
+      "number": 8
+    },
+    {
+      "question_id": "F1-Q10",
+      "question": "Kneeling figure – the humorous features suggest that he might be a ___ at a Javanese court.",
+      "answer": "Jester",
+      "difficulty": "Medium",
+      "floor": "1",
+      "gallery": "Maritime Trade",
+      "marking_notes": "",
+      "points": 2,
+      "images": [],
+      "hints": [
+        "hints/F1-Q10-1.jpg"
+      ],
+      "hint_text": "",
+      "number": 9
     },
     {
       "question_id": "F1-Q21",
-      "question": "Adorned with intricate brass and silver designs, this Japanese weapon holds a floral secret. Can you identify the flower?",
+      "question": "Adorned with intricate brass and silver designs, this Japanese weapon holds a foral secret. Can you uncover the flower?",
       "answer": "Chrysanthemums",
       "difficulty": "Medium",
       "floor": "1",
+      "gallery": "Maritime Trade",
       "marking_notes": "",
       "points": 2,
       "images": [],
       "hints": [
         "hints/F1-Q21-1.jpg"
       ],
-      "gallery": "Maritime Trade",
       "hint_text": "",
-      "number": 8
+      "number": 10
     },
     {
       "question_id": "F2-Q08",
-      "question": "What type of tree was used to make the Makara Palanquin Ornament?",
+      "question": "What type of tree is the Makara Palaquin Ornament made of?",
       "answer": "Jackfruit Tree",
       "difficulty": "Medium",
       "floor": "2",
+      "gallery": "Ancestors and Rituals",
       "marking_notes": "",
       "points": 2,
       "images": [],
       "hints": [
         "hints/F2-Q08-1.jpg"
       ],
-      "gallery": "Ancestors and Rituals",
       "hint_text": "",
-      "number": 9
-    },
-    {
-      "question_id": "F2-Q34",
-      "question": "Find the ancestor carvings from Nias island. How many figures are tied together?",
-      "answer": "6",
-      "difficulty": "Medium",
-      "floor": "2",
-      "marking_notes": "",
-      "points": 2,
-      "images": [],
-      "hints": [
-        "hints/F2-Q34-1.jpg"
-      ],
-      "gallery": "Ancestors and Rituals",
-      "hint_text": "",
-      "number": 10
+      "number": 11
     },
     {
       "question_id": "F2-Q07",
@@ -956,23 +970,24 @@ window.QUESTION_SETS = {
       "answer": "15.8 metres",
       "difficulty": "Easy",
       "floor": "2",
+      "gallery": "Sacred Caves",
       "marking_notes": "Accept 15.8 m or 15.8 metres.",
       "points": 1,
       "images": [],
       "hints": [
         "hints/F2-Q07-1.jpg"
       ],
-      "gallery": "Sacred Caves",
       "hint_text": "",
-      "number": 11
+      "number": 12
     },
     {
       "question_id": "F2-Q24",
-      "question": "These ornaments were thought to help ____________ . Identify the correct answer below.\n\nA. encourage rats to drink the oil in the lamps. \nB. prevent rats from nesting in the lamps. \nC. encourage mice to drink rain water collected in the lamps. \nD. prevent mice from drinking the oil in the lamps. ",
+      "question": "These ornaments were thought to help ____________ ? Choose 1 option below: A. encourage rats to drink the oil in the lamps. B. prevent rats from nesting in the lamps. C. encourage mice to drink rain water collected in the lamps. D. prevent mice from drinking the oil in the lamps.",
       "answer": "D",
       "difficulty": "Medium",
       "floor": "2",
-      "marking_notes": "D. Prevent mice from drinking the oil in the lamps. The equivalent full answer is acceptable for manual marking.",
+      "gallery": "Christian Art",
+      "marking_notes": "D. Prevent mice from drinking the oil in the lamps. Accept an equivalent written answer for manual marking.",
       "points": 2,
       "images": [
         "question-images/F2-Q24-1.jpg",
@@ -981,74 +996,54 @@ window.QUESTION_SETS = {
       "hints": [
         "hints/F2-Q24-1.jpg"
       ],
-      "gallery": "Christian Art",
-      "hint_text": "",
-      "number": 12
-    },
-    {
-      "question_id": "F2-Q11",
-      "question": "Flora and fauna are common motifs used in ancient artifacts. Born in mud, immortalised in stone.\nI bloom on a post where no seeds were sown.\n\nWhat am I?",
-      "answer": "Lotus",
-      "difficulty": "Medium",
-      "floor": "2",
-      "marking_notes": "",
-      "points": 2,
-      "images": [
-        "question-images/F2-Q11-1.jpg"
-      ],
-      "hints": [
-        "hints/F2-Q11-1.jpg",
-        "hints/F2-Q11-2.jpg"
-      ],
-      "gallery": "Ancient Religions (The Kwan Im Thong Hood Cho Temple Gallery)",
       "hint_text": "",
       "number": 13
     },
     {
       "question_id": "F2-Q36",
-      "question": "Find the painting of a man divided into three regions. In which tradition of art did this type of painting become popular?",
+      "question": "There is a painting of a man who is divided into three regions. This type of painting became very popular in _____ art?",
       "answer": "Jain",
       "difficulty": "Medium",
       "floor": "2",
+      "gallery": "Ancient Religions (The Kwan Im Thong Hood Cho Temple Gallery)",
       "marking_notes": "",
       "points": 2,
       "images": [],
       "hints": [
         "hints/F2-Q36-1.jpg"
       ],
-      "gallery": "Ancient Religions (The Kwan Im Thong Hood Cho Temple Gallery)",
       "hint_text": "",
       "number": 14
     },
     {
       "question_id": "F2-Q22",
-      "question": "Kendi are handleless, spouted water vessels found across Southeast Asia. How many spouts does this rare kendi have?",
+      "question": "Kendi are handleless, spouted water vessels found across Southeast Asia. This kendi is rare because it has how many spouts?",
       "answer": "3",
       "difficulty": "Easy",
       "floor": "2",
+      "gallery": "Islamic Art",
       "marking_notes": "",
       "points": 1,
       "images": [],
       "hints": [
         "hints/F2-Q22-1.jpg"
       ],
-      "gallery": "Islamic Art",
       "hint_text": "",
       "number": 15
     },
     {
       "question_id": "F2-Q29",
-      "question": "Name one type of wood typically used to make the top piece of a qin.",
-      "answer": "Chinese fir or parasol wood",
+      "question": "Selecting the right wood is crucial to qin making. Name one type of wood typically used to make the top piece of a qin.",
+      "answer": "Chinese fir or parasol trees",
       "difficulty": "Medium",
       "floor": "2",
-      "marking_notes": "Accept Chinese fir, parasol wood or parasol tree.",
+      "gallery": "Elegant Sounds",
+      "marking_notes": "Accept Chinese fir, parasol tree or parasol trees.",
       "points": 2,
       "images": [],
       "hints": [
         "hints/F2-Q29-1.jpg"
       ],
-      "gallery": "Elegant Sounds",
       "hint_text": "",
       "number": 16
     }
@@ -1056,235 +1051,235 @@ window.QUESTION_SETS = {
 };
 window.TEAM_ROUTES = {
   "1": [
-    "F2-Q02",
-    "F2-Q06",
-    "F2-Q16",
+    "F2-Q05",
+    "F2-Q20",
     "F2-Q11",
-    "F2-Q18",
     "F2-Q21",
-    "F2-Q31",
-    "F2-Q13",
-    "F1-Q07",
+    "F2-Q28",
+    "F2-Q29",
+    "F1-Q04",
+    "F1-Q05",
     "F1-Q10",
-    "F1-Q22",
+    "F1-Q11",
     "F1-Q13",
+    "F1-Q14",
     "F3-Q08",
     "F3-Q11",
     "F3-Q16",
-    "F3-Q02"
+    "F3-Q03"
   ],
   "2": [
     "F1-Q10",
-    "F1-Q22",
+    "F1-Q11",
     "F1-Q13",
-    "F1-Q07",
+    "F1-Q14",
+    "F1-Q04",
+    "F1-Q05",
     "F3-Q08",
     "F3-Q11",
     "F3-Q16",
-    "F3-Q02",
-    "F2-Q02",
-    "F2-Q06",
-    "F2-Q16",
+    "F3-Q03",
+    "F2-Q05",
+    "F2-Q20",
     "F2-Q11",
-    "F2-Q18",
     "F2-Q21",
-    "F2-Q31",
-    "F2-Q13"
+    "F2-Q28",
+    "F2-Q29"
   ],
   "3": [
     "F3-Q08",
     "F3-Q11",
     "F3-Q16",
-    "F3-Q02",
-    "F2-Q02",
-    "F2-Q06",
-    "F2-Q16",
+    "F3-Q03",
+    "F2-Q05",
+    "F2-Q20",
     "F2-Q11",
-    "F2-Q18",
     "F2-Q21",
-    "F2-Q31",
-    "F2-Q13",
-    "F1-Q07",
+    "F2-Q28",
+    "F2-Q29",
+    "F1-Q04",
+    "F1-Q05",
     "F1-Q10",
-    "F1-Q22",
-    "F1-Q13"
+    "F1-Q11",
+    "F1-Q13",
+    "F1-Q14"
   ],
   "4": [
     "F2-Q11",
-    "F2-Q18",
     "F2-Q21",
-    "F2-Q31",
-    "F2-Q13",
-    "F2-Q02",
-    "F2-Q06",
-    "F2-Q16",
-    "F1-Q07",
+    "F2-Q28",
+    "F2-Q29",
+    "F2-Q05",
+    "F2-Q20",
+    "F1-Q04",
+    "F1-Q05",
     "F1-Q10",
-    "F1-Q22",
+    "F1-Q11",
     "F1-Q13",
+    "F1-Q14",
     "F3-Q08",
     "F3-Q11",
     "F3-Q16",
-    "F3-Q02"
+    "F3-Q03"
   ],
   "5": [
-    "F1-Q02",
+    "F1-Q16",
     "F1-Q20",
+    "F1-Q23",
     "F1-Q24",
+    "F1-Q25",
     "F1-Q26",
     "F3-Q06",
     "F3-Q07",
     "F3-Q15",
-    "F3-Q02",
-    "F2-Q04",
-    "F2-Q05",
-    "F2-Q20",
+    "F3-Q05",
+    "F2-Q02",
+    "F2-Q16",
     "F2-Q18",
     "F2-Q13",
-    "F2-Q29",
-    "F2-Q36",
+    "F2-Q11",
     "F2-Q31"
   ],
   "6": [
     "F2-Q13",
-    "F2-Q29",
-    "F2-Q36",
+    "F2-Q11",
     "F2-Q31",
-    "F2-Q04",
-    "F2-Q05",
-    "F2-Q20",
+    "F2-Q02",
+    "F2-Q16",
     "F2-Q18",
-    "F1-Q02",
+    "F1-Q16",
     "F1-Q20",
+    "F1-Q23",
     "F1-Q24",
+    "F1-Q25",
     "F1-Q26",
     "F3-Q06",
     "F3-Q07",
     "F3-Q15",
-    "F3-Q02"
+    "F3-Q05"
   ],
   "7": [
     "F3-Q15",
-    "F3-Q02",
+    "F3-Q05",
     "F3-Q06",
     "F3-Q07",
-    "F2-Q04",
-    "F2-Q05",
-    "F2-Q20",
+    "F2-Q02",
+    "F2-Q16",
     "F2-Q18",
     "F2-Q13",
-    "F2-Q29",
-    "F2-Q36",
+    "F2-Q11",
     "F2-Q31",
-    "F1-Q02",
+    "F1-Q16",
     "F1-Q20",
+    "F1-Q23",
     "F1-Q24",
+    "F1-Q25",
     "F1-Q26"
   ],
   "8": [
     "F2-Q18",
     "F2-Q13",
-    "F2-Q29",
-    "F2-Q36",
+    "F2-Q11",
     "F2-Q31",
-    "F2-Q04",
-    "F2-Q05",
-    "F2-Q20",
-    "F1-Q02",
+    "F2-Q02",
+    "F2-Q16",
+    "F1-Q16",
     "F1-Q20",
+    "F1-Q23",
     "F1-Q24",
+    "F1-Q25",
     "F1-Q26",
     "F3-Q06",
     "F3-Q07",
     "F3-Q15",
-    "F3-Q02"
+    "F3-Q05"
   ],
   "9": [
     "F3-Q02",
     "F3-Q03",
     "F3-Q14",
-    "F3-Q10",
+    "F3-Q12",
     "F2-Q01",
     "F2-Q14",
-    "F2-Q35",
     "F2-Q27",
     "F2-Q10",
-    "F2-Q28",
-    "F2-Q11",
+    "F2-Q36",
     "F2-Q30",
     "F1-Q03",
     "F1-Q28",
-    "F1-Q31",
-    "F1-Q30"
+    "F1-Q08",
+    "F1-Q21",
+    "F1-Q12",
+    "F1-Q14"
   ],
   "10": [
     "F1-Q03",
     "F1-Q28",
-    "F1-Q31",
-    "F1-Q30",
+    "F1-Q08",
+    "F1-Q21",
+    "F1-Q12",
+    "F1-Q14",
     "F3-Q02",
     "F3-Q03",
     "F3-Q14",
-    "F3-Q10",
+    "F3-Q12",
     "F2-Q01",
     "F2-Q14",
-    "F2-Q35",
     "F2-Q27",
     "F2-Q10",
-    "F2-Q28",
-    "F2-Q11",
+    "F2-Q36",
     "F2-Q30"
   ],
   "11": [
     "F2-Q10",
-    "F2-Q28",
-    "F2-Q11",
+    "F2-Q36",
     "F2-Q30",
     "F2-Q01",
     "F2-Q14",
-    "F2-Q35",
     "F2-Q27",
     "F1-Q03",
     "F1-Q28",
-    "F1-Q31",
-    "F1-Q30",
+    "F1-Q08",
+    "F1-Q21",
+    "F1-Q12",
+    "F1-Q14",
     "F3-Q02",
     "F3-Q03",
     "F3-Q14",
-    "F3-Q10"
+    "F3-Q12"
   ],
   "12": [
     "F3-Q14",
-    "F3-Q10",
+    "F3-Q12",
     "F3-Q02",
     "F3-Q03",
     "F2-Q01",
     "F2-Q14",
-    "F2-Q35",
     "F2-Q27",
     "F2-Q10",
-    "F2-Q28",
-    "F2-Q11",
+    "F2-Q36",
     "F2-Q30",
     "F1-Q03",
     "F1-Q28",
-    "F1-Q31",
-    "F1-Q30"
+    "F1-Q08",
+    "F1-Q21",
+    "F1-Q12",
+    "F1-Q14"
   ],
   "13": [
     "F3-Q09",
     "F3-Q13",
-    "F3-Q15",
+    "F3-Q14",
     "F3-Q05",
     "F1-Q12",
     "F1-Q25",
+    "F1-Q06",
     "F1-Q18",
+    "F1-Q10",
     "F1-Q21",
     "F2-Q08",
-    "F2-Q34",
     "F2-Q07",
     "F2-Q24",
-    "F2-Q11",
     "F2-Q36",
     "F2-Q22",
     "F2-Q29"
@@ -1292,55 +1287,55 @@ window.TEAM_ROUTES = {
   "14": [
     "F1-Q12",
     "F1-Q25",
+    "F1-Q06",
     "F1-Q18",
+    "F1-Q10",
     "F1-Q21",
     "F2-Q08",
-    "F2-Q34",
     "F2-Q07",
     "F2-Q24",
-    "F2-Q11",
     "F2-Q36",
     "F2-Q22",
     "F2-Q29",
     "F3-Q09",
     "F3-Q13",
-    "F3-Q15",
+    "F3-Q14",
     "F3-Q05"
   ],
   "15": [
     "F2-Q08",
-    "F2-Q34",
     "F2-Q07",
     "F2-Q24",
-    "F2-Q11",
     "F2-Q36",
     "F2-Q22",
     "F2-Q29",
     "F3-Q09",
     "F3-Q13",
-    "F3-Q15",
+    "F3-Q14",
     "F3-Q05",
     "F1-Q12",
     "F1-Q25",
+    "F1-Q06",
     "F1-Q18",
+    "F1-Q10",
     "F1-Q21"
   ],
   "16": [
     "F1-Q21",
+    "F1-Q10",
     "F1-Q12",
     "F1-Q25",
+    "F1-Q06",
     "F1-Q18",
     "F2-Q08",
-    "F2-Q34",
     "F2-Q07",
     "F2-Q24",
-    "F2-Q11",
     "F2-Q36",
     "F2-Q22",
     "F2-Q29",
     "F3-Q09",
     "F3-Q13",
-    "F3-Q15",
+    "F3-Q14",
     "F3-Q05"
   ]
 };
