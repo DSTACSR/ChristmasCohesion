@@ -20,7 +20,7 @@ function correct(q,input){const s=String(input).trim(),n=norm(s);if(!n)return fa
  case 'F2-Q21':return sameTerms(s,['watercolour','ink','paper']);
  case 'F3-Q08':return sameTerms(s,['qilin','phoenix']);
  case 'F3-Q03':return sameTerms(s,['kris','scabbard']);
- case 'F3-Q14':return sameTerms(s,['turkish','arabic','persian']);
+ case 'F3-Q14':return sameTerms(s.replace(/\bottoman\s+turkish\b/gi,'turkish'),['turkish','arabic','persian']);
  case 'F2-Q28':return /^1501\s*(?:[,;\/–—-]|and|\s)\s*1736$/i.test(s);
  case 'F3-Q09':return ['yellow','red','pink','white'].includes(n);
  case 'F3-Q13':return /^(?:colour|color)\s*(?:,|and)\s*style$/i.test(s)||/^style\s*(?:,|and)\s*(?:colour|color)$/i.test(s);
