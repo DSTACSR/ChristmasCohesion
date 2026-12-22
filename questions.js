@@ -968,7 +968,7 @@ window.QUESTION_SETS = {
     },
     {
       "question_id": "F2-Q24",
-      "question": "What were these ornaments thought to help do?",
+      "question": "These ornaments were thought to help ____________ . Identify the correct answer below.\n\nA. encourage rats to drink the oil in the lamps. \nB. prevent rats from nesting in the lamps. \nC. encourage mice to drink rain water collected in the lamps. \nD. prevent mice from drinking the oil in the lamps. "",
       "answer": "D",
       "difficulty": "Medium",
       "floor": "2",
