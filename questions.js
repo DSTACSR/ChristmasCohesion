@@ -135,7 +135,7 @@ window.QUESTION_SETS = {
     },
     {
       "question_id": "F1-Q10",
-      "question": "Search for the exhibit \"Kneeling figure\", and complete the blank in the description: The humorous features suggest that he might be a _____ at a Javanese court.",
+      "question": "Search for the exhibit \"Kneeling figure\", and complete the blank in the description: The humorous features and the kris suggest that he might be a _____ at a Javanese court.",
       "answer": "Jester",
       "difficulty": "Easy",
       "floor": "1",
