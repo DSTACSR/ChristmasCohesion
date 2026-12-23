@@ -13,6 +13,7 @@ const list=s=>words(s).split(' ').filter(x=>!['and','the','a','an','of','are','i
 function sameTerms(s,terms){const a=list(s).map(x=>({watercolor:'watercolour',keris:'kris',kirin:'qilin',colors:'colour'}[x]||x));return a.length===terms.length&&terms.every(t=>a.includes(t))}
 function correct(q,input){const s=String(input).trim(),n=norm(s);if(!n)return false;
  switch(q.question_id){
+ case 'F1-Q18':return /^(?:(?:a|the)\s+)?(?:fragments?\s+of\s+(?:(?:a|the)\s+)?)?(?:storage\s+)?jars?(?:\s+fragments?)?(?:\s+(?:(?:packed|filled)\s+with|containing|with|full\s+of)\s+(?:changsha\s+)?bowls?)?$/.test(words(s));
  case 'F2-Q07':return /^15[.,]80*\s*(m|metres?|meters?)?$/i.test(s);
  case 'F3-Q11':return /^(?:three[\s-]+quarters(?:\s+full)?|¾|3\s*\/\s*4|75\s*(?:%|percent)(?:\s+full)?|0[.,]750*)$/i.test(s);
  case 'F1-Q13':return numeric(s)===3;
@@ -23,7 +24,7 @@ function correct(q,input){const s=String(input).trim(),n=norm(s);if(!n)return fa
  case 'F3-Q14':return sameTerms(s.replace(/\bottoman\s+turkish\b/gi,'turkish'),['turkish','arabic','persian']);
  case 'F2-Q28':return /^1501\s*(?:[,;\/–—-]|and|\s)\s*1736$/i.test(s);
  case 'F3-Q09':return ['yellow','red','pink','white'].includes(n);
- case 'F3-Q13':return /^(?:colour|color)\s*(?:,|and)\s*style$/i.test(s)||/^style\s*(?:,|and)\s*(?:colour|color)$/i.test(s);
+ case 'F3-Q13':return /^(?:colou?r\s*(?:,|and|&|\s)\s*style|style\s*(?:,|and|&|\s)\s*colou?r)$/i.test(s);
  case 'F1-Q25':return sameTerms(s,['wood','ivory','metal']);
  case 'F2-Q24':return (aliases[q.question_id]||[]).some(a=>norm(a)===n)||/^(?:prevent|stop|keep|deter)\s+(?:the\s+)?(?:mice|mouse)\s+(?:from\s+)?(?:drinking|drink|eating|consuming)\s+(?:the\s+)?oil(?:\s+(?:in|from)\s+(?:the\s+)?lamps?)?$/i.test(s);
  }
